@@ -3,3 +3,4 @@ build/
 *.exe
 *.out
 __pycache__/
+sensor_v0
